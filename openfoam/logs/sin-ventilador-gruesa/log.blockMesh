@@ -1,0 +1,90 @@
+/*---------------------------------------------------------------------------*\
+  =========                 |
+  \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox
+   \\    /   O peration     | Website:  https://openfoam.org
+    \\  /    A nd           | Version:  13
+     \\/     M anipulation  |
+\*---------------------------------------------------------------------------*/
+Build  : 13-18870c24d21c
+Exec   : blockMesh -case runs/sin-ventilador-gruesa
+Date   : Dec 04 2026
+Time   : 13:33:45
+Host   : "magi"
+PID    : 833
+I/O    : uncollated
+Case   : runs/sin-ventilador-gruesa
+nProcs : 1
+sigFpe : Enabling floating point exception trapping (FOAM_SIGFPE).
+fileModificationChecking : Monitoring run-time modified files using timeStampMaster (fileModificationSkew 10)
+allowSystemOperations : Allowing user-supplied system call operations
+
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+Create time
+
+Reading "blockMeshDict"
+
+Creating block mesh from
+    "system/blockMeshDict"
+Creating block edges
+No non-planar block faces defined
+Creating topology blocks
+Creating topology patches
+
+Creating block mesh topology
+
+Basic statistics
+    Number of internal faces : 4
+    Number of boundary faces : 22
+    Number of defined boundary faces : 22
+    Number of undefined boundary faces : 0
+
+Checking topology
+Creating block offsets
+Creating merge list .
+
+Creating polyMesh from blockMesh
+Creating patches
+Creating cells
+Creating points with scale 1
+    Block 0 cell size :
+        i : 0.1 .. 0.1
+        j : 0.05
+        k : 0.1 .. 0.1
+    Block 1 cell size :
+        i : 0.1 .. 0.1
+        j : 0.05
+        k : 0.1 .. 0.1
+    Block 2 cell size :
+        i : 0.1 .. 0.1
+        j : 0.05
+        k : 0.1 .. 0.1
+    Block 3 cell size :
+        i : 0.1 .. 0.1
+        j : 0.05
+        k : 0.1
+    Block 4 cell size :
+        i : 0.1 .. 0.1
+        j : 0.05
+        k : 0.1
+
+No patch pairs to merge
+
+Writing polyMesh
+----------------
+Mesh Information
+----------------
+  boundingBox: (0 0 0) (4 0.05 3.5)
+  nPoints: 2952
+  nCells: 1400
+  nFaces: 5675
+  nInternalFaces: 2725
+----------------
+Patches
+----------------
+  patch 0 (start: 2725 size: 133) name: pared
+  patch 1 (start: 2858 size: 12) name: ventana
+  patch 2 (start: 2870 size: 5) name: radiador
+  patch 3 (start: 2875 size: 2800) name: frenteFondo
+
+End
+

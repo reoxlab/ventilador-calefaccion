@@ -1,0 +1,1 @@
+El primer arranque con dos procesos falló antes del solver porque PMIx no pudo abrir un socket. El primer arranque en serie usó potencia en la frontera y terminó con una excepción de coma flotante en realizableKE a 0,006 s. La producción usa una fuente volumétrica y un proceso por caso.

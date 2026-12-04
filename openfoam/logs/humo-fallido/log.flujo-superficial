@@ -1,0 +1,89 @@
+/*---------------------------------------------------------------------------*\
+  =========                 |
+  \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox
+   \\    /   O peration     | Website:  https://openfoam.org
+    \\  /    A nd           | Version:  13
+     \\/     M anipulation  |
+\*---------------------------------------------------------------------------*/
+Build  : 13-18870c24d21c
+Exec   : foamRun -case runs/humo-serie
+Date   : Dec 04 2026
+Time   : 13:32:29
+Host   : "magi"
+PID    : 363
+I/O    : uncollated
+Case   : runs/humo-serie
+nProcs : 1
+sigFpe : Enabling floating point exception trapping (FOAM_SIGFPE).
+fileModificationChecking : Monitoring run-time modified files using timeStampMaster (fileModificationSkew 10)
+allowSystemOperations : Allowing user-supplied system call operations
+
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+Create time
+
+Create mesh for time = 0
+
+Selecting solver fluid
+Selecting thermodynamics package 
+{
+    type            heRhoThermo;
+    mixture         pureMixture;
+    transport       const;
+    thermo          eConst;
+    equationOfState Boussinesq;
+    specie          specie;
+    energy          sensibleInternalEnergy;
+}
+
+Selecting turbulence model type RAS
+    Selecting RAS turbulence model realizableKE
+No MRF models present
+
+Courant Number mean: 0 max: 0
+Selecting thermophysical transport type RAS
+Selecting RAS thermophysical transport model eddyDiffusivity
+
+PIMPLE: No convergence criteria found
+
+
+PIMPLE: Operating solver in transient mode with 1 outer corrector
+PIMPLE: Operating solver in PISO mode
+
+
+
+Starting time loop
+
+Reading surface description:
+    medio
+
+wallHeatFlux paredTermica:
+    processing wall patches: 
+        pared
+        ventana
+        radiador
+
+Courant Number mean: 0 max: 0
+deltaT = 0.006
+Time = 0.006s
+
+diagonal:  Solving for rho, Initial residual = 0, Final residual = 0, No Iterations 0
+DILUPBiCGStab:  Solving for Ux, Initial residual = 0.999998774, Final residual = 2.264217087e-16, No Iterations 1
+DILUPBiCGStab:  Solving for Uz, Initial residual = 1, Final residual = 6.866260807e-10, No Iterations 1
+DILUPBiCGStab:  Solving for e, Initial residual = 1, Final residual = 4.414921621e-16, No Iterations 1
+GAMG:  Solving for p_rgh, Initial residual = 0.5322834676, Final residual = 0.0173924903, No Iterations 5
+diagonal:  Solving for rho, Initial residual = 0, Final residual = 0, No Iterations 0
+time step continuity errors : sum local = 7.332687722e-06, global = 2.934019643e-07, cumulative = 2.934019643e-07
+GAMG:  Solving for p_rgh, Initial residual = 0.3085188063, Final residual = 5.189431314e-08, No Iterations 19
+diagonal:  Solving for rho, Initial residual = 0, Final residual = 0, No Iterations 0
+time step continuity errors : sum local = 2.934031421e-07, global = 2.934019643e-07, cumulative = 5.868039286e-07
+#0  Foam::error::printStack(Foam::Ostream&) at ??:?
+#1  Foam::sigFpe::sigHandler(int) at ??:?
+#2  ? in "/usr/lib/x86_64-linux-gnu/libc.so.6"
+#3  ? in "/usr/lib/x86_64-linux-gnu/libm.so.6"
+#4  Foam::sqrt(Foam::Field<double>&, Foam::UList<double> const&) at ??:?
+#5  Foam::tmp<Foam::DimensionedField<double, Foam::volMesh, Foam::Field> > Foam::sqrt<Foam::volMesh, Foam::Field>(Foam::tmp<Foam::DimensionedField<double, Foam::volMesh, Foam::Field> > const&) at ??:?
+#6  Foam::RASModels::realizableKE<Foam::compressibleMomentumTransportModel>::correct() at ??:?
+#7  ? in "/opt/openfoam13/platforms/linux64GccDPInt32Opt/bin/foamRun"
+#8  ? in "/usr/lib/x86_64-linux-gnu/libc.so.6"
+#9  __libc_start_main in "/usr/lib/x86_64-linux-gnu/libc.so.6"
+#10  ? in "/opt/openfoam13/platforms/linux64GccDPInt32Opt/bin/foamRun"

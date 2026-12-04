@@ -1,0 +1,11 @@
+graphify-out/
+.venv/
+__pycache__/
+.pytest_cache/
+openfoam/runs/
+*.vtp
+*.vtu
+out/*.mp4
+out/*.png
+out/*.log
+entrega/

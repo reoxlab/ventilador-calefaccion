@@ -1,0 +1,23 @@
+#!/usr/bin/env bash
+# Genera y ejecuta modo en runs/destino. Recibe opciones del generador.
+# Usa uno o dos procesos según NPROCS y devuelve el estado del solver.
+set -e
+cd "$(dirname "$0")"
+export HWLOC_COMPONENTS=-gl
+. /opt/openfoam13/etc/bashrc
+modo=${1:?Indica el modo}
+destino=${2:?Indica el nombre de la corrida}
+[[ "$destino" =~ ^[a-zA-Z0-9_-]+$ ]]
+caso="runs/$destino"
+nprocs=${NPROCS:-2}
+nice -n 19 python3 generar_caso.py "$caso" "$modo" --nprocs "$nprocs" "${@:3}"
+nice -n 19 blockMesh -case "$caso" > "$caso/log.blockMesh" 2>&1
+nice -n 19 topoSet -case "$caso" > "$caso/log.topoSet" 2>&1
+nice -n 19 checkMesh -case "$caso" -allGeometry -allTopology > "$caso/log.checkMesh" 2>&1
+rg -q 'Mesh OK' "$caso/log.checkMesh"
+solver=(foamRun -case "$caso")
+if [[ "$nprocs" == 2 ]]; then
+    nice -n 19 decomposePar -case "$caso" > "$caso/log.decomposePar" 2>&1
+    solver=(mpirun --bind-to none -np "$nprocs" foamRun -parallel -case "$caso")
+fi
+/usr/bin/time -f '%e' -o "$caso/wallclock_s.txt" nice -n 19 "${solver[@]}" > "$caso/log.solver" 2>&1
