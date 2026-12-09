@@ -33,6 +33,6 @@ El ventilador elevó la temperatura a la altura de los tobillos en este modelo. 
 
 ## Archivos locales
 
-Los campos nativos, cortes, mallas generadas y registros originales en `openfoam/runs/` quedan fuera del control de versiones por volumen. Se conservan los registros de producción comprimidos y los campos de la rejilla para reproducir el vídeo. Los cortes sueltos `.vtp` y `.vtu`, el MP4, los fotogramas, los registros del render, las copias de entrega, la salida de Graphify, los entornos virtuales y las cachés quedan fuera del repositorio. El vídeo se genera en `out/ventilador-calefaccion-9x16.mp4`.
+Los campos nativos, cortes, mallas generadas y registros originales en `openfoam/runs/` quedan fuera del control de versiones por volumen. Se conservan los registros de producción comprimidos y los campos de la rejilla para reproducir el vídeo. Los cortes sueltos `.vtp` y `.vtu`, el MP4, los fotogramas, los registros del render, las copias de entrega, la salida de Graphify, los entornos virtuales y las cachés quedan fuera del repositorio. El vídeo v0.2.0 (45,0 s, esqueleto maestro) se genera en `out/ventilador-calefaccion-9x16-v020.mp4` con `/home/rixuko/venvs/reoxlab-render/bin/python render/video_pygame.py`.
 
 Música del vídeo: «Heroic Age», Kevin MacLeod (incompetech.com), Creative Commons Atribución 3.0. Se recorta el tramo para el vídeo y se aplica un fundido de salida. [Licencia CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)
