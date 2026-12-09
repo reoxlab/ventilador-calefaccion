@@ -76,7 +76,7 @@ franja inferior).
 6. **36–42 s — Veredicto:** se responde la pregunta inicial con
    el número MEDIDO: a 0,10 m del suelo tras 300 s, con
    ventilador 22,38 °C frente a 16,11 °C sin él: **+6,27 °C**.
-   (El reel original declaraba 3–4 °C: el valor medido es 6,27 °C
+   ( el valor medido es 6,27 °C
    y es el que se publica; la diferencia frente al reel queda
    documentada en `docs/verificacion.md`, no se ajusta.)
 7. **42–45 s — Tarjeta final (3 s, diseño único):** fondo vino

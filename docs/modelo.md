@@ -2,7 +2,7 @@
 
 Se compara el calentamiento del mismo cuarto con el ventilador apagado y encendido. Los dos casos parten del reposo a 16 °C. El ancho es de 4,0 m, la altura de 3,5 m y el espesor de la rebanada de 0,05 m. El eje horizontal es `x`, el eje vertical es `z` y la gravedad apunta hacia abajo con magnitud de 9,81 m/s². En la dirección `y` se usa una celda y las dos caras se declaran `empty`.
 
-El reel muestra una ventana alta a la izquierda, un radiador debajo y un ventilador de piso a la derecha. Se reprodujo esa disposición a partir de las lecturas suministradas. Los parámetros térmicos y mecánicos que la referencia no publica se fijaron como hipótesis del caso. El intento de clonar el repositorio de Inviscid AI terminó con `Could not resolve host: github.com`. Se construyó la geometría propia desde cero. [Reel de Inviscid AI (1)](https://www.instagram.com/reel/Dfl_VQjhltI/) · [Archivos de Inviscid AI (2)](https://github.com/InviscidAI/OpenfoamCases)
+La escena muestra una ventana alta a la izquierda, un radiador debajo y un ventilador de piso a la derecha. Se reprodujo esa disposición a partir de las lecturas suministradas. Los parámetros térmicos y mecánicos que la referencia no publica se fijaron como hipótesis del caso. El intento de clonar el repositorio terminó con `Could not resolve host: github.com`. Se construyó la geometría propia desde cero. · [Archivos (2)](https://github.com/InviscidAI/OpenfoamCases)
 
 ## Fuentes y fronteras
 
